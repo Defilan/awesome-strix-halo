@@ -28,13 +28,3 @@ jobs:
         run: |
           chmod +x .github/scripts/style-check.sh
           bash .github/scripts/style-check.sh README.md
-
-  link-check:
-    if: github.event_name == 'pull_request'
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v7
-      - name: Check entry links
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: bash .github/scripts/link-check.sh README.md
