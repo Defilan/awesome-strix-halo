@@ -163,6 +163,7 @@ Two Strix Halo boxes join over USB4 or Thunderbolt, or a Radeon dGPU augments th
 
 ## Tools & Monitoring
 
+- [boxwrench/xdna-top](https://github.com/boxwrench/xdna-top) - Linux terminal monitor that records GPU memory use alongside per-process NPU submissions and completions.
 - [ianbarber/strix-halo-skills](https://github.com/ianbarber/strix-halo-skills) - Claude Code skill that installs PyTorch on gfx1151 where the official wheels do not work.
 - [jwmoss/strixhalo-doctor](https://github.com/jwmoss/strixhalo-doctor) - Read-only diagnostic CLI turning system, GPU and container signals into likely causes with evidence.
 - [LaurentZuijdwijk/bosgame-m5-gnome-extension](https://github.com/LaurentZuijdwijk/bosgame-m5-gnome-extension) - GNOME top-bar power-level indicator for the Bosgame M5.
