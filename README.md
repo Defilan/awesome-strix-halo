@@ -182,11 +182,11 @@ Two Strix Halo boxes join over USB4 or Thunderbolt, or a Radeon dGPU augments th
 
 ## Community & Resources
 
-- [r/StrixHalo](https://www.reddit.com/r/StrixHalo/) - Community subreddit where most engines in this list were first announced, with benchmarks and troubleshooting.
 - [1337hero/awesome-rdna](https://github.com/1337hero/awesome-rdna) - Sister curated list of AI and LLM tooling for AMD RDNA graphics, from RX 7000 cards through this APU.
+- [r/StrixHalo](https://www.reddit.com/r/StrixHalo/) - Community subreddit where most engines in this list were first announced, with benchmarks and troubleshooting.
 - [Strix Halo HomeLab wiki](https://github.com/kyuz0/strixhalo-homelab) - Community wiki covering hardware, OSes and AI setup for Ryzen AI MAX systems.
 - [Strix Halo Stars](https://strix-halo-stars.com/) - Interview series with people building software for this platform, including AMD's Lemonade team.
 
 ## Contributing
 
-Contributions are welcome. Read the [contribution guidelines](contributing.md) before opening a pull request.
+Contributions are welcome. Read the [contribution guidelines](contributing.md) before opening a pull request. This project follows the [Code of Conduct](code-of-conduct.md).

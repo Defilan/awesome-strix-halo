@@ -1,0 +1,30 @@
+name: Report a broken or stale entry
+description: Flag a dead link, renamed repository, or description that no longer holds
+title: "Link or entry: "
+labels: ["broken-link"]
+body:
+  - type: input
+    id: entry
+    attributes:
+      label: Entry
+      placeholder: https://github.com/owner/repo
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What is wrong?
+      options:
+        - Dead link
+        - Repository moved or was renamed
+        - Archived or abandoned
+        - Description is stale or wrong
+        - Duplicate entry
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      placeholder: New URL, what changed, or the evidence for the update.

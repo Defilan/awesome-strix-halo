@@ -108,6 +108,40 @@ if [ -n "$struct" ]; then
   err=$((err + $(printf '%s\n' "$struct" | grep -c .)))
 fi
 
+# ---- S9 alphabetical order within each entry block ----
+# Each contiguous block of entry lines is one section list; compare link text
+# case-insensitively. Contributors add entries in PRs, so catch order early.
+alpha=$(awk '
+  function linkname(line,   s) {
+    s = line
+    sub(/^- \[/, "", s)
+    sub(/\].*$/, "", s)
+    return tolower(s)
+  }
+  /^- \[[^]]+\]\(https:\/\// {
+    n = linkname($0)
+    if (prev != "" && n < prev) {
+      printf "ERROR L%-5s %-28s %s\n", NR, "S9/alphabetical", "entries must be alphabetical: \"" n "\" after \"" prev "\""
+    }
+    prev = n
+    next
+  }
+  { prev = "" }
+' "$README")
+if [ -n "$alpha" ]; then
+  printf '%s\n' "$alpha"
+  err=$((err + $(printf '%s\n' "$alpha" | grep -c .)))
+fi
+
+# ---- S9 duplicate entry links ----
+dups=$(grep -oE '^- \[[^]]+\]\(https://[^)]+\)' "$README" \
+  | grep -oE 'https://[^)]+' | sort | uniq -d)
+if [ -n "$dups" ]; then
+  while IFS= read -r url; do
+    report ERROR "-" "S9/duplicate" "link appears more than once: $url"
+  done <<< "$dups"
+fi
+
 echo
 echo "checked $total entry descriptions: $err error(s), $warn warning(s)"
 [ "$err" -eq 0 ] || { echo "style-check failed — fix the ERRORs above."; exit 1; }

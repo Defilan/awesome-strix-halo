@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Contributing guidelines
+    url: https://github.com/jwmoss/awesome-amdstrixhalo/blob/main/contributing.md
+    about: Entry format, inclusion rules, and how to open a pull request.

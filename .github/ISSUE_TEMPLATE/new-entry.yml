@@ -1,0 +1,48 @@
+name: Suggest an entry
+description: Propose a project, guide, or tool for the list
+title: "Add: "
+labels: ["new-entry"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for suggesting an entry. Read
+        [contributing.md](https://github.com/jwmoss/awesome-amdstrixhalo/blob/main/contributing.md)
+        first. The fastest path is a pull request that follows the entry format;
+        this issue works too.
+  - type: input
+    id: link
+    attributes:
+      label: Canonical link
+      placeholder: https://github.com/owner/repo
+    validations:
+      required: true
+  - type: input
+    id: section
+    attributes:
+      label: Suggested section
+      placeholder: Strix Halo Engines
+  - type: textarea
+    id: why
+    attributes:
+      label: What does it do, and what Strix Halo / gfx1151 evidence supports it?
+      description: Name the README line, code path, or measured result.
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Proposed one-line description
+      description: Start with an uppercase letter, end with a period, no marketing language.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: The project was active in the last 12 months
+        - label: I am not affiliated with the project, or I disclose it below
+  - type: input
+    id: affiliation
+    attributes:
+      label: Affiliation
+      placeholder: None

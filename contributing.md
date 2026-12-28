@@ -2,6 +2,8 @@
 
 Thanks for helping make **Awesome AMD Strix Halo** better. This list aims for one thing: a Strix Halo owner should be able to trust every line. The five principles below are how we keep it that way. Read them before opening a pull request.
 
+This project follows the [Contributor Code of Conduct](code-of-conduct.md). By participating, you agree to its terms.
+
 ## The five principles
 
 ### 1. Explicitly about Strix Halo
@@ -71,9 +73,21 @@ Self-submissions are welcome and evaluated by the same five principles as any ot
 ## Submitting a pull request
 
 1. Fork the repo and add your entry to the most appropriate section, in alphabetical order.
-2. Update the Contents table of contents if you add a new section.
-3. Open a pull request that names the project and points to the evidence behind principles 1, 3, and 4 (the Strix-specific content, the proof of function, and recent activity).
-4. One pull request per logical addition is preferred.
+2. Update the Contents table of contents if you add a new section. Add a new
+   section only when at least three entries fit it; otherwise use the closest
+   existing section.
+3. Run `bash .github/scripts/style-check.sh README.md` locally, or enable the
+   pre-push hook once with `git config core.hooksPath .githooks`.
+4. Open a pull request with the template, naming the project and pointing to the
+   evidence behind principles 1, 3, and 4 (the Strix-specific content, the proof
+   of function, and recent activity). If you cannot open a pull request, use the
+   [Suggest an entry](https://github.com/jwmoss/awesome-amdstrixhalo/issues/new/choose)
+   issue form instead.
+5. One pull request per logical addition is preferred.
+
+CI runs `awesome-lint`, the house style check, and a link check on every pull
+request. The style check enforces entry format, naming canon, length, punctuation,
+alphabetical order within each section, and duplicate links.
 
 We may rewrite the description of an accepted entry to match the rest of the list, in a separate commit after the merge.
 
