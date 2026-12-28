@@ -2,11 +2,11 @@
 
 > A curated list of awesome LLM inference engines, tools, guides, and resources for AMD Strix Halo and its unified-memory Ryzen AI machines.
 
-Strix Halo is AMD's desktop APU: a Ryzen AI Max or Max+ 395 (Radeon 8060S / 8050S iGPU, `gfx1151`) with up to 128 GB of LPDDR5X-8000 unified memory that the GPU addresses through GTT, beside a 40 CU RDNA 3.5 iGPU and an XDNA 2 NPU. Machines include the Framework Desktop, AMD Ryzen AI Halo dev box, GMKtec EVO-X2, Bosgame M5, Minisforum MS-S1 MAX, ASUS ROG Flow Z13, and GEEKOM A9 Mega. The community shipped an unusual number of from-scratch engines for this one chip; this list collects them with the evidence each author published.
+Strix Halo is AMD's desktop APU family (`gfx1151`): Ryzen AI Max 385, Max+ 390, and Max+ 395, with a Radeon 8050S (32 CU) or 8060S (40 CU) RDNA 3.5 iGPU and up to 128 GB of LPDDR5X-8000 unified memory that the GPU addresses through GTT, beside an XDNA 2 NPU. Configurations differ by memory (32, 64, or 128 GB), CPU cores (8, 12, or 16), iGPU (32 or 40 CU), and firmware UMA/GTT settings, so a number in this list belongs to the configuration its author names. Machines include the Framework Desktop, AMD Ryzen AI Halo dev box, GMKtec EVO-X2, Bosgame M5, Minisforum MS-S1 MAX, ASUS ROG Flow Z13, and GEEKOM A9 Mega. The community shipped an unusual number of from-scratch engines for this one chip; this list collects them with the evidence each author published.
 
-**Platform essentials:** `x86_64` · `gfx1151` · `RDNA 3.5, 40 CU` · `~250 GB/s unified LPDDR5X-8000` · `up to 128 GB shared RAM` · `XDNA 2 NPU` · `USB4 / Thunderbolt`
+**Platform essentials:** `x86_64` · `gfx1151` · `RDNA 3.5, 32–40 CU` · `~250 GB/s LPDDR5X-8000` · `32 / 64 / 128 GB unified RAM` · `XDNA 2 NPU` · `USB4 / Thunderbolt`
 
-Entries must name Strix Halo, Ryzen AI Max, Radeon 8060S, or `gfx1151` in their own README, or publish results measured on this hardware. Generic ROCm or LLM tooling that merely runs here is out. Note: the maintainer (jwmoss) lists his own projects (owl, strixhalo-doctor) below; they follow the same bar as everything else.
+Entries must name Strix Halo, Ryzen AI Max, Radeon 8050S/8060S, or `gfx1151` in their own README, or publish results measured on this hardware. Generic ROCm or LLM tooling that merely runs here is out. Note: the maintainer (jwmoss) lists his own projects (owl, strixhalo-doctor) below; they follow the same bar as everything else.
 
 ## Contents
 

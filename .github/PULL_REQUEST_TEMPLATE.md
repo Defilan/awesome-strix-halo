@@ -11,6 +11,7 @@
 
 - Repository link:
 - Section:
+- Hardware configuration (RAM, SKU or iGPU):
 - Strix Halo / `gfx1151` evidence (README line, code path, or measured result):
 
 ## Checklist

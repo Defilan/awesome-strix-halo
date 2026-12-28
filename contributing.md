@@ -18,7 +18,7 @@ One line, in your own words, starting with what the thing *is*. Opening with a c
 
 ### 3. Proof of function
 
-Include verifiable evidence: benchmark numbers (with the engine, ROCm, and driver versions used, so results stay interpretable as the stack moves), working commands, or a build reproducible from source. Prefer source-reproducible projects; if an entry is binary-only (a container or wheel that cannot be rebuilt from source), say so in the description, and never link to entries hosted on unknown third-party mirrors. A results table that is still empty, or a README that says the run or the weights upload is still pending, does not count as proof yet.
+Include verifiable evidence: benchmark numbers (with the memory configuration and SKU or iGPU, plus engine and ROCm versions when known, so results stay interpretable as the stack moves), working commands, or a build reproducible from source. Prefer source-reproducible projects; if an entry is binary-only (a container or wheel that cannot be rebuilt from source), say so in the description, and never link to entries hosted on unknown third-party mirrors. A results table that is still empty, or a README that says the run or the weights upload is still pending, does not count as proof yet.
 
 ### 4. Maintained
 
@@ -40,6 +40,7 @@ Link to the canonical repository, not a redirect or mirror — if a project move
 - Separate the link and the description with ` - ` (space-hyphen-space), not an em dash.
 - Aim for about 16 words. Longer is fine when every added clause carries a number or a named technique; 30 words is the ceiling. Padding a line with prose is not.
 - Spell the platform the way the rest of the list does: `Strix Halo`, `gfx1151`, `Ryzen AI Max+ 395`, `Radeon 8060S`, `XDNA 2`, `RDNA 3.5`, `ROCm`, `HIP`, `llama.cpp`, `vLLM`, `SGLang`, `NVIDIA`, `AMD`.
+- Name the configuration behind a number when it matters: `32 GB` / `64 GB` / `128 GB`, `8050S` / `8060S`, or the SKU.
 - No semicolons or em/en dashes inside the description, and at most one colon, used to introduce a list.
 - Name numbers with units the same way: `tok/s` for decode and prefill rates.
 
