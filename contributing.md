@@ -6,7 +6,7 @@ Thanks for helping make **Awesome AMD Strix Halo** better. This list aims for on
 
 ### 1. Explicitly about Strix Halo
 
-The project must explicitly target the AMD Strix Halo / `gfx1151` platform (or its siblings `gfx1150` Strix Point and Gorgon Halo) in its own README or code — unified-memory handling, HIP kernels for RDNA 3.5, XDNA 2 NPU paths, USB4 two-machine tricks — or publish results measured on a real Strix Halo machine. Generic ROCm or LLM tooling that merely runs here like any other GPU does not qualify. Rule of thumb: if the repository's own body never mentions Strix Halo, Ryzen AI Max, Radeon 8060S, or `gfx1151`, it is out.
+The project must explicitly target the AMD Strix Halo platform (`gfx1151`) in its own README or code — unified-memory handling, HIP kernels for RDNA 3.5, XDNA 2 NPU paths, USB4 two-machine tricks — or publish results measured on a real Strix Halo machine. Generic ROCm or LLM tooling that merely runs here like any other GPU does not qualify. Rule of thumb: if the repository's own body never mentions Strix Halo, Ryzen AI Max, Radeon 8060S, or `gfx1151`, it is out.
 
 Supporting the chip is not the same as measuring on it. A project that targets several AMD parts (RDNA 3, RDNA 4, and gfx1151, for example) qualifies when it shows results from Strix Halo hardware, not only a build flag or a dispatch entry for gfx1151.
 
@@ -37,7 +37,7 @@ Link to the canonical repository, not a redirect or mirror — if a project move
 - Keep it to one line, free of marketing language (principle 2).
 - Separate the link and the description with ` - ` (space-hyphen-space), not an em dash.
 - Aim for about 16 words. Longer is fine when every added clause carries a number or a named technique; 30 words is the ceiling. Padding a line with prose is not.
-- Spell the platform the way the rest of the list does: `Strix Halo`, `Gorgon Halo`, `gfx1151`, `Ryzen AI Max+ 395`, `Radeon 8060S`, `XDNA 2`, `RDNA 3.5`, `ROCm`, `HIP`, `llama.cpp`, `vLLM`, `SGLang`, `NVIDIA`, `AMD`.
+- Spell the platform the way the rest of the list does: `Strix Halo`, `gfx1151`, `Ryzen AI Max+ 395`, `Radeon 8060S`, `XDNA 2`, `RDNA 3.5`, `ROCm`, `HIP`, `llama.cpp`, `vLLM`, `SGLang`, `NVIDIA`, `AMD`.
 - No semicolons or em/en dashes inside the description, and at most one colon, used to introduce a list.
 - Name numbers with units the same way: `tok/s` for decode and prefill rates.
 

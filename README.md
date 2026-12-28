@@ -2,11 +2,11 @@
 
 > A curated list of awesome LLM inference engines, tools, guides, and resources for AMD Strix Halo and its unified-memory Ryzen AI machines.
 
-Strix Halo is AMD's desktop APU: a Ryzen AI Max or Max+ 395 (Radeon 8060S / 8050S iGPU, `gfx1151`) with up to 128 GB of LPDDR5X-8000 unified memory that the GPU addresses through GTT, beside a 40 CU RDNA 3.5 iGPU and an XDNA 2 NPU. Machines include the Framework Desktop, AMD Ryzen AI Halo dev box, GMKtec EVO-X2, Bosgame M5, Minisforum MS-S1 MAX, ASUS ROG Flow Z13, and GEEKOM A9 Mega. Its sibling Gorgon Halo (Ryzen AI Max+ PRO 495) raises pooled memory to 192 GB. The community shipped an unusual number of from-scratch engines for this one chip; this list collects them with the evidence each author published.
+Strix Halo is AMD's desktop APU: a Ryzen AI Max or Max+ 395 (Radeon 8060S / 8050S iGPU, `gfx1151`) with up to 128 GB of LPDDR5X-8000 unified memory that the GPU addresses through GTT, beside a 40 CU RDNA 3.5 iGPU and an XDNA 2 NPU. Machines include the Framework Desktop, AMD Ryzen AI Halo dev box, GMKtec EVO-X2, Bosgame M5, Minisforum MS-S1 MAX, ASUS ROG Flow Z13, and GEEKOM A9 Mega. The community shipped an unusual number of from-scratch engines for this one chip; this list collects them with the evidence each author published.
 
 **Platform essentials:** `x86_64` · `gfx1151` · `RDNA 3.5, 40 CU` · `~250 GB/s unified LPDDR5X-8000` · `up to 128 GB shared RAM` · `XDNA 2 NPU` · `USB4 / Thunderbolt`
 
-Entries must name Strix Halo, Gorgon Halo, Ryzen AI Max, or `gfx1151`/`gfx1150` in their own README, or publish results measured on this hardware. Generic ROCm or LLM tooling that merely runs here is out. Note: the maintainer (jwmoss) lists his own projects (owl, strixhalo-doctor) below; they follow the same bar as everything else.
+Entries must name Strix Halo, Ryzen AI Max, Radeon 8060S, or `gfx1151` in their own README, or publish results measured on this hardware. Generic ROCm or LLM tooling that merely runs here is out. Note: the maintainer (jwmoss) lists his own projects (owl, strixhalo-doctor) below; they follow the same bar as everything else.
 
 ## Contents
 
@@ -50,7 +50,7 @@ llama.cpp, Ollama, vLLM and SGLang all landed `gfx1151` paths upstream. The entr
 - [1bit-MONSTER/engine](https://github.com/1bit-MONSTER/engine) - Model-agnostic engine serving the GPU through AMD's HRX runtime and the XDNA 2 NPU through its own runtime, shipped as a bootable image and a Lemonade backend.
 - [BlackRiver-AI/DeepRiver-Flash-Server](https://github.com/BlackRiver-AI/DeepRiver-Flash-Server) - Gufo patch series serving the complete DeepSeek V4.1 Flash 1214 checkpoint on 128 GB: all 384 experts, 1M context, a 103 GiB SSD-resident Engram table.
 - [Cheblan/faf](https://github.com/Cheblan/faf) - HIP engine built for concurrent coding agents, serving Qwen4-35B-A3B, Qwen3.8-Flash-Next and Mistral 5 Nano with 1M-token slots and a Responses API.
-- [gufo-org/gufo](https://github.com/gufo-org/gufo) - Open engine for Ryzen AI unified-memory machines from 32 to 192 GiB, serving text, vision, speech and image models from one binary with extensions and USB4 two-machine mode.
+- [gufo-org/gufo](https://github.com/gufo-org/gufo) - Open engine for unified-memory Ryzen AI machines, serving text, vision, speech and image models from one binary on gfx1151, with extensions and USB4 two-machine mode.
 - [HawgAuto/DeepStrix](https://github.com/HawgAuto/DeepStrix) - Unquantized DeepSeek-V4.1-Flash 763B streaming experts from NVMe through libiree on the GPU and NPU, with no HIP, HSA or XRT linked.
 - [Heretek-AI/chlorine-server](https://github.com/Heretek-AI/chlorine-server) - AGPL clean-room rebuild of the closed halogen 0.1.3 engine from behavioral notes, matching greedy token streams on identical weights.
 - [hon6/hon6-qwen4-inference](https://github.com/hon6/hon6-qwen4-inference) - Fork of llama.cpp plus a hand-written HIP decoder for Qwen4-35B-A3B, reporting prefill on par with Gufo and decode above halogen.
