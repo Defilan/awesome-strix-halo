@@ -81,7 +81,7 @@ Self-submissions are welcome and evaluated by the same five principles as any ot
 4. Open a pull request with the template, naming the project and pointing to the
    evidence behind principles 1, 3, and 4 (the Strix-specific content, the proof
    of function, and recent activity). If you cannot open a pull request, use the
-   [Suggest an entry](https://github.com/jwmoss/awesome-amdstrixhalo/issues/new/choose)
+   [Suggest an entry](https://github.com/jwmoss/awesome-strix-halo/issues/new/choose)
    issue form instead.
 5. One pull request per logical addition is preferred.
 
